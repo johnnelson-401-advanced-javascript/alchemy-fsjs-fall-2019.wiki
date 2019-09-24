@@ -14,9 +14,9 @@ The stages mentioned are .
   The actual physical data. I.E. the sales information for our customers, or our customer/user database. The physical model specifically states HOW the data must look. What types of info are in it, Numbers, Strings, Booleans, etc. The physical model is the actual implementation of a database.
 
 per the reading, the final conclusions are;  
-*Data modeling is the process of developing data model for the data to be stored in a Database.
-*Data Models ensure consistency in naming conventions, default values, semantics, security while ensuring quality of the data.
-*There are three types of conceptual, logical, and physical.
+* Data modeling is the process of developing data model for the data to be stored in a Database.  
+* Data Models ensure consistency in naming conventions, default values, semantics, security while ensuring quality of the data.  
+* There are three types of conceptual, logical, and physical.  
 ### The main aim of conceptual model is to establish the entities, their attributes, and their relationships.
 ### Logical data model defines the structure of the data elements and set the relationships between them.
 ### A Physical Data Model describes the database specific implementation of the data model.
