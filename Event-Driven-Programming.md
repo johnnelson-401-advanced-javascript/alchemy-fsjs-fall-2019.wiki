@@ -9,5 +9,6 @@ We create objects that are callback functions that contain everything needed abo
 
 This creates a state where our project can be listening for events and dynamically changing as the user interacts. It also can quickly cause minor errors to become major ones.
 
--Memory leaks are the accumulation of excess garbage objects and can be avoided by turning off listeners when they are deprecated. 
--To avoid headaches we separate as many functions as we can so they are just objects that our event handler can call upon as needed.
+- Memory leaks are the accumulation of excess garbage objects and can be avoided by turning off listeners when they are deprecated.   
+
+- To avoid headaches we separate as many functions as we can so they are just objects that our event handler can call upon as needed.
