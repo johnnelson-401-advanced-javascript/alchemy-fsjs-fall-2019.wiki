@@ -1,4 +1,4 @@
-#What is Event Driven Programming?
+# What is Event Driven Programming?
 It is the concept of allowing callback functions to respond when events are triggered.  
   
 - An Event Handler is a callback function that will be called when an event is triggered.  
