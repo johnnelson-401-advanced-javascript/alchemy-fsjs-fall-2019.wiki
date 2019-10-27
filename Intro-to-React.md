@@ -8,20 +8,22 @@ JSX produces react `elements` that react uses to separate the concerns of varied
 
 It functions a lot like our "Marty-ware" version of components that used vanilla JS to render DOM. Here is an example from our groups Whiskepedia.  
 
-```function htmlToDOM(html) {```
-    ```const template = document.createElement('template');```
-    ```template.innerHTML = html;```
-    ```const content = template.content;```
+```
+function htmlToDOM(html) {
+    const template = document.createElement('template');
+    template.innerHTML = html;
+    const content = template.content;
 
-    ```if(content.children.length > 1) {```
-        ```throw new Error('html needs to have single parent element');```
-    ```}```
+    if(content.children.length > 1) {
+        throw new Error('html needs to have single parent element');
+    }
     
-    ```const firstElementChild = content.firstElementChild;```
-    ```return firstElementChild;```
-```}```
+    const firstElementChild = content.firstElementChild;
+    return firstElementChild;```
+}
 
-```export default htmlToDOM;```
+export default htmlToDOM;
+```
 
 
 React is a library that handles a lot of the bulk work for us. It it a prebuilt library that handles creating components as React Elements, much like we created components for Whiskepedia.
