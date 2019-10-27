@@ -85,11 +85,15 @@ export default Component;
 We want to renderDOM without having to create all that, instead we can use JS to control it much more directly and use built in checks along the way.  
 To render DOM with react, we call `ReactDOM.render();`   
 
-```const element = <h1>Hello, world</h1>;
-ReactDOM.render(element, document.getElementById('root'));```
+```
+const element = <h1>Hello, world</h1>;
+ReactDOM.render(element, document.getElementById('root'));
+```
+
   That will create our h1 element and render it. Now we know why Marty used the root on his index.html page. 
 ### Here is how the last example on our readings worked. Very simple demo of React using JavaScript to only update what has changed without us having to write event listeners for every single element.  
-```function tick() {
+```
+function tick() {
   const element = (
     <div>
       <h1>Hello, world!</h1>
