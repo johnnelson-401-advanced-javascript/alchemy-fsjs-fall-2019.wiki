@@ -1,30 +1,32 @@
 #  JSX
 JSX is a Syntax Extension to JavaScript. It looks like a template expression but "**comes with the full power of JavaScript.**"  
-```const element = <h1>Hello, world!</h1>;
-```
+
+`const element = <h1>Hello, world!</h1>;`
+
 
 JSX produces react `elements` that react uses to separate the concerns of varied components.
 
 It functions a lot like our "Marty-ware" version of components that used vanilla JS to render DOM. Here is an example from our groups Whiskepedia.  
-```
 
-function htmlToDOM(html) {
-    const template = document.createElement('template');
-    template.innerHTML = html;
-    const content = template.content;
+```function htmlToDOM(html) {```
+    ```const template = document.createElement('template');```
+    ```template.innerHTML = html;```
+    ```const content = template.content;```
 
-    if(content.children.length > 1) {
-        throw new Error('html needs to have single parent element');
-    }
+    ```if(content.children.length > 1) {```
+        ```throw new Error('html needs to have single parent element');```
+    ```}```
     
-    const firstElementChild = content.firstElementChild;
-    return firstElementChild;
-}
+    ```const firstElementChild = content.firstElementChild;```
+    ```return firstElementChild;```
+```}```
 
-export default htmlToDOM;
-```
+```export default htmlToDOM;```
+
 
 React is a library that handles a lot of the bulk work for us. It it a prebuilt library that handles creating components as React Elements, much like we created components for Whiskepedia.
+
+
 ```
 class Component {
     constructor(props) {
@@ -73,9 +75,11 @@ class Component {
     }
 }
 
-export default Component; ```
+export default Component; 
+```
 
-  ##  React makes it simple.  
+  ##  React makes it simple. 
+ 
 We want to renderDOM without having to create all that, instead we can use JS to control it much more directly and use built in checks along the way.  
 To render DOM with react, we call `ReactDOM.render();`   
 
